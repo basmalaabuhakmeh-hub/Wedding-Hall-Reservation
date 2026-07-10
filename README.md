@@ -6,16 +6,16 @@ Group 6 software engineering project for a wedding hall reservation system.
 
 | Folder | Contents |
 |--------|----------|
-| [`phase1/`](phase1/) | Requirements / phase 1 deliverables |
+| [`phase1/`](phase1/) | Requirements / phase 1 deliverables and feedback |
 | [`phase2/`](phase2/) | Design / phase 2 deliverables and feedback |
-| [`phase3/`](phase3/) | Implementation / phase 3 deliverables |
-| [`final/`](final/) | Final project report |
+| [`phase3/`](phase3/) | Implementation / phase 3 deliverables and feedback |
+| [`final/`](final/) | Final project report and feddback |
 
 ## Deliverables
 
-- **Phase 1:** `G6.pdf`, `phase1.1_G6.pdf`
+- **Phase 1:** `phase1.1_G6.pdf`, instructor feedback PDF
 - **Phase 2:** `phase2.pdf`, instructor feedback PDF
-- **Phase 3:** `phase3_G6.pdf`
+- **Phase 3:** `phase3_G6.pdf`, instructor feedback PDF
 - **Final:** `G6_FinalReport.pdf`
 
 ## Team
